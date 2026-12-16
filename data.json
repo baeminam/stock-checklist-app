@@ -1,26 +1,26 @@
 {
-  "fetched_at": "2026-12-16T09:26:00+00:00",
+  "fetched_at": "2026-12-16T16:35:39+00:00",
   "source_note": "공개 무료 API(Yahoo Finance, Frankfurter, 미국 재무부, 뉴욕 연준)에서 조회한 참고 데이터입니다. 투자 조언이 아니며, 점수는 사용자가 직접 판단해서 매깁니다.",
   "items": {
     "usdkrw": {
       "ok": true,
       "data": {
-        "latest_date": "2026-12-15",
-        "latest": 1341.55,
+        "latest_date": "2026-12-16",
+        "latest": 1351.5,
         "vs_5pts_ago": {
-          "date": "2026-12-08",
-          "value": 1318.96,
-          "change": 22.59
+          "date": "2026-12-09",
+          "value": 1319.41,
+          "change": 32.09
         },
         "vs_20pts_ago": {
-          "date": "2026-11-17",
-          "value": 1336.21,
-          "change": 5.34
+          "date": "2026-11-18",
+          "value": 1332.33,
+          "change": 19.17
         },
         "vs_60pts_ago": {
-          "date": "2026-09-22",
-          "value": 1356.15,
-          "change": -14.6
+          "date": "2026-09-23",
+          "value": 1365.35,
+          "change": -13.85
         }
       },
       "label": "원/달러 환율 (USD/KRW)"
@@ -29,21 +29,21 @@
       "ok": true,
       "data": {
         "latest_date": "2026-12-16",
-        "latest": 24.29,
+        "latest": 25.01,
         "vs_5pts_ago": {
-          "date": "2026-12-08",
-          "value": 21.83,
-          "change": 2.46
+          "date": "2026-12-09",
+          "value": 20.73,
+          "change": 4.28
         },
         "vs_20pts_ago": {
-          "date": "2026-11-17",
-          "value": 25.46,
-          "change": -1.17
+          "date": "2026-11-18",
+          "value": 24.56,
+          "change": 0.45
         },
         "vs_60pts_ago": {
-          "date": "2026-09-22",
-          "value": 14.21,
-          "change": 10.08
+          "date": "2026-09-23",
+          "value": 15.18,
+          "change": 9.83
         }
       },
       "label": "VIX 지수"
@@ -51,22 +51,22 @@
     "kospi": {
       "ok": true,
       "data": {
-        "latest_date": "2026-12-16",
-        "latest": 5039.6899,
+        "latest_date": "2026-12-15",
+        "latest": 5010.04,
         "vs_5pts_ago": {
           "date": "2026-12-08",
           "value": 5328.4102,
-          "change": -288.7202
+          "change": -318.3701
         },
         "vs_20pts_ago": {
           "date": "2026-11-17",
           "value": 4968.48,
-          "change": 71.21
+          "change": 41.5601
         },
         "vs_60pts_ago": {
           "date": "2026-09-16",
           "value": 6717.9702,
-          "change": -1678.2803
+          "change": -1707.9302
         }
       },
       "label": "KOSPI 지수"
@@ -74,22 +74,22 @@
     "us10y_nominal": {
       "ok": true,
       "data": {
-        "latest_date": "2026-12-14",
-        "latest": 4.859,
+        "latest_date": "2026-12-16",
+        "latest": 4.869,
         "vs_5pts_ago": {
-          "date": "2026-12-07",
-          "value": 5.004,
-          "change": -0.145
+          "date": "2026-12-09",
+          "value": 4.937,
+          "change": -0.068
         },
         "vs_20pts_ago": {
-          "date": "2026-11-13",
-          "value": 5.154,
-          "change": -0.295
+          "date": "2026-11-17",
+          "value": 5.103,
+          "change": -0.234
         },
         "vs_60pts_ago": {
-          "date": "2026-09-18",
-          "value": 4.998,
-          "change": -0.139
+          "date": "2026-09-22",
+          "value": 4.968,
+          "change": -0.099
         }
       },
       "label": "미국 10년물 명목금리(%)"
@@ -120,22 +120,22 @@
     "fed_funds_rate": {
       "ok": true,
       "data": {
-        "latest_date": "2026-12-14",
+        "latest_date": "2026-12-15",
         "latest": 4.14,
         "vs_5pts_ago": {
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "value": 3.89,
           "change": 0.25
         },
         "vs_20pts_ago": {
-          "date": "2026-11-13",
+          "date": "2026-11-16",
           "value": 3.88,
           "change": 0.26
         },
         "vs_60pts_ago": {
-          "date": "2026-09-16",
-          "value": 3.63,
-          "change": 0.51
+          "date": "2026-09-17",
+          "value": 3.88,
+          "change": 0.26
         }
       },
       "label": "연준 실효 기준금리(EFFR, %)"
@@ -143,22 +143,22 @@
     "breakeven_inflation": {
       "ok": true,
       "data": {
-        "latest_date": "2026-12-14",
-        "latest": 2.089,
+        "latest_date": "2026-12-16",
+        "latest": 2.099,
         "vs_5pts_ago": {
-          "date": "2026-12-07",
-          "value": 2.124,
-          "change": -0.035
+          "date": "2026-12-09",
+          "value": 2.057,
+          "change": 0.042
         },
         "vs_20pts_ago": {
-          "date": "2026-11-13",
-          "value": 2.234,
-          "change": -0.145
+          "date": "2026-11-17",
+          "value": 2.183,
+          "change": -0.084
         },
         "vs_60pts_ago": {
-          "date": "2026-09-18",
-          "value": 2.388,
-          "change": -0.299
+          "date": "2026-09-22",
+          "value": 2.358,
+          "change": -0.259
         }
       },
       "approx": true,
@@ -167,22 +167,22 @@
     "hy_oas_spread": {
       "ok": true,
       "data": {
-        "latest_date": "2026-12-14",
-        "latest": 3.85,
+        "latest_date": "2026-12-15",
+        "latest": 3.91,
         "vs_5pts_ago": {
-          "date": "2026-12-07",
-          "value": 3.63,
-          "change": 0.22
+          "date": "2026-12-08",
+          "value": 3.6,
+          "change": 0.31
         },
         "vs_20pts_ago": {
-          "date": "2026-11-16",
-          "value": 3.34,
-          "change": 0.51
+          "date": "2026-11-17",
+          "value": 3.43,
+          "change": 0.48
         },
         "vs_60pts_ago": {
-          "date": "2026-09-21",
-          "value": 2.66,
-          "change": 1.19
+          "date": "2026-09-22",
+          "value": 2.68,
+          "change": 1.23
         }
       },
       "label": "하이일드 스프레드(OAS, %)"
@@ -190,7 +190,7 @@
   },
   "hy_spread_reference": {
     "note": "문서의 무효화 조건 예시(HY 스프레드 75bp=0.75%p 이상 확대)를 최근 20거래일 변화에 참고로 대입한 값입니다. 베토 트리거 판정(급확대 여부)은 사용자가 직접 내립니다.",
-    "change_20d_pct_points": 0.51,
+    "change_20d_pct_points": 0.48,
     "exceeds_75bp_reference": false
   }
 }
